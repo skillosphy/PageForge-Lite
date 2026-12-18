@@ -35,6 +35,7 @@ void BufferPool::Access(int page_id, bool is_write) {
     }
 
     ++stats_.misses;
+    policy_->PrepareAccess(page_id);
     if (resident_dirty_.size() == frames_) {
         const int victim = policy_->Evict();
         policy_->Remove(victim);
