@@ -1,4 +1,7 @@
+#include "arc_policy.h"
 #include "buffer_pool.h"
+#include "clock_policy.h"
+#include "lru2_policy.h"
 #include "lru_policy.h"
 #include "trace_reader.h"
 
@@ -11,12 +14,18 @@
 
 namespace {
 
-std::unique_ptr<pageforge::Policy> CreatePolicy(const std::string& name) {
+std::unique_ptr<pageforge::Policy> CreatePolicy(const std::string& name, std::size_t frames) {
     if (name == "lru") {
         return std::make_unique<pageforge::LruPolicy>();
     }
-    if (name == "clock" || name == "lru2" || name == "arc") {
-        throw std::runtime_error("Policy '" + name + "' is scheduled for Part 2");
+    if (name == "clock") {
+        return std::make_unique<pageforge::ClockPolicy>(frames);
+    }
+    if (name == "lru2") {
+        return std::make_unique<pageforge::Lru2Policy>();
+    }
+    if (name == "arc") {
+        return std::make_unique<pageforge::ArcPolicy>(frames);
     }
     throw std::invalid_argument("Unknown policy: " + name);
 }
@@ -49,7 +58,7 @@ int main(int argc, char* argv[]) {
 
     try {
         const std::size_t frames = ParseFrames(frames_arg);
-        auto policy = CreatePolicy(policy_name);
+        auto policy = CreatePolicy(policy_name, frames);
         const auto accesses = pageforge::ReadTraceFile(trace_path);
 
         pageforge::BufferPool pool(frames, std::move(policy));
