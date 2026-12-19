@@ -22,6 +22,9 @@ add_library(pageforge_core STATIC
     src/trace_reader.cpp
     src/buffer_pool.cpp
     src/lru_policy.cpp
+    src/clock_policy.cpp
+    src/lru2_policy.cpp
+    src/arc_policy.cpp
 )
 target_include_directories(pageforge_core PUBLIC ${CMAKE_CURRENT_SOURCE_DIR}/include)
 target_link_libraries(pageforge_core PUBLIC pageforge_options)
@@ -42,7 +45,10 @@ if (NOT GTest_FOUND)
     FetchContent_MakeAvailable(googletest)
 endif()
 
-add_executable(pageforge_tests tests/part1_test.cpp)
+add_executable(pageforge_tests
+    tests/part1_test.cpp
+    tests/part2_test.cpp
+)
 target_link_libraries(pageforge_tests PRIVATE pageforge_core pageforge_options GTest::gtest_main)
 target_compile_definitions(pageforge_tests PRIVATE
     PROJECT_SOURCE_DIR_PATH="${CMAKE_CURRENT_SOURCE_DIR}"

@@ -9,6 +9,10 @@ class Policy {
 public:
     virtual ~Policy() = default;
 
+    /// Optional hook called on a miss before Evict(), so adaptive policies
+    /// (such as ARC) can inspect the incoming page ID before choosing a victim.
+    virtual void PrepareAccess(int /*page_id*/) {}
+
     /// Called on every access to a resident page, and when a page is loaded.
     virtual void RecordAccess(int page_id) = 0;
 
