@@ -1,3 +1,4 @@
+#include "bplus_tree.h"
 #include "buffer_pool.h"
 #include "extendible_hash.h"
 #include "ops_reader.h"
@@ -47,6 +48,41 @@ void RunHash(const std::vector<pageforge::IndexOp>& ops, pageforge::BufferPool& 
               << index.Accesses() << '\n';
 }
 
+void RunBTree(const std::vector<pageforge::IndexOp>& ops, pageforge::BufferPool& pool, bool dump) {
+    pageforge::BPlusTree index([&pool, dump](int page_id, bool is_write) {
+        if (dump) {
+            std::cout << page_id << ' ' << (is_write ? 'W' : 'R') << '\n';
+        }
+        pool.Access(page_id, is_write);
+    });
+
+    for (const auto& op : ops) {
+        switch (op.type) {
+            case pageforge::OpType::kInsert:
+                index.Insert(op.key);
+                break;
+            case pageforge::OpType::kGet:
+                index.Get(op.key);
+                break;
+            case pageforge::OpType::kDelete:
+                index.Delete(op.key);
+                break;
+            case pageforge::OpType::kScan:
+                index.Scan(op.key, op.hi);
+                break;
+        }
+    }
+
+    std::cout << "btree,"
+              << index.Height() << ','
+              << index.NumNodes() << ','
+              << index.LeafSplits() << ','
+              << index.InternalSplits() << ','
+              << index.GetsFound() << ','
+              << index.RangeKeys() << ','
+              << index.Accesses() << '\n';
+}
+
 } // namespace
 
 int main(int argc, char* argv[]) {
@@ -77,7 +113,7 @@ int main(int argc, char* argv[]) {
         if (index_type == "hash") {
             RunHash(ops, pool, dump);
         } else if (index_type == "btree") {
-            throw std::invalid_argument("btree index is not implemented yet (Part 4)");
+            RunBTree(ops, pool, dump);
         } else {
             throw std::invalid_argument("Unknown index type: " + index_type);
         }

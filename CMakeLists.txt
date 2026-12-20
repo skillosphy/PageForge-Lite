@@ -28,6 +28,7 @@ add_library(pageforge_core STATIC
     src/sim_util.cpp
     src/ops_reader.cpp
     src/extendible_hash.cpp
+    src/bplus_tree.cpp
 )
 target_include_directories(pageforge_core PUBLIC ${CMAKE_CURRENT_SOURCE_DIR}/include)
 target_link_libraries(pageforge_core PUBLIC pageforge_options)
@@ -56,6 +57,7 @@ add_executable(pageforge_tests
     tests/part1_test.cpp
     tests/part2_test.cpp
     tests/part3_test.cpp
+    tests/part4_test.cpp
 )
 target_link_libraries(pageforge_tests PRIVATE pageforge_core pageforge_options GTest::gtest_main)
 target_compile_definitions(pageforge_tests PRIVATE
