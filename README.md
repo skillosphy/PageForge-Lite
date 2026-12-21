@@ -1,10 +1,10 @@
 # PageForge Lite
 
-A database buffer pool and index simulator written in C++17.
+A database buffer pool and index simulator written in C++.
 
 ## Description
 
-PageForge Lite models how a database decides which pages to keep in memory. It replays page-access traces through a fixed-size buffer pool and compares four page-replacement policies by hits, misses, evictions and dirty write-backs.
+PageForge Lite simulates how a database decides which pages to keep in memory. It replays page-access traces through a fixed-size buffer pool and compares four page-replacement policies by hits, misses, evictions and dirty write-backs.
 
 It also includes two page-based indexes, an extendible hash and a B+tree. Each bucket or node occupies one page, and every page an index touches goes through the same buffer pool, so policies can be compared on index workloads as well as raw traces.
 
