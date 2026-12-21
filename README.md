@@ -2,6 +2,10 @@
 
 A database buffer pool and index simulator written in C++.
 
+## Authors
+
+Mohammad Hassaan (2024302) , Muhammad Zaid (2024491) and Hamza Khan (2024208)
+
 ## Description
 
 PageForge Lite simulates how a database decides which pages to keep in memory. It replays page-access traces through a fixed-size buffer pool and compares four page-replacement policies by hits, misses, evictions and dirty write-backs.
@@ -89,8 +93,6 @@ tests/           GoogleTest suites, one per project part
 Project Guide/   Project brief, sample traces and expected outputs
 ```
 
-## Authors
 
-Mohammad Hassaan, Muhammad Zaid and Hamza Khan
 
 Developed for the Advanced DBMS course at the GIK Institute of Engineering Sciences and Technology.
