@@ -1,0 +1,201 @@
+{
+  "tests": 27,
+  "name": "AllTests",
+  "testsuites": [
+    {
+      "name": "TraceReaderTest",
+      "tests": 3,
+      "testsuite": [
+        {
+          "name": "ReadsTinyTrace",
+          "file": "\/mnt\/c\/Users\/pc\/Desktop\/PageForge Lite\/tests\/part1_test.cpp",
+          "line": 20
+        },
+        {
+          "name": "SkipsCommentsAndBlankLines",
+          "file": "\/mnt\/c\/Users\/pc\/Desktop\/PageForge Lite\/tests\/part1_test.cpp",
+          "line": 31
+        },
+        {
+          "name": "RejectsMissingFile",
+          "file": "\/mnt\/c\/Users\/pc\/Desktop\/PageForge Lite\/tests\/part1_test.cpp",
+          "line": 47
+        }
+      ]
+    },
+    {
+      "name": "LruPolicyTest",
+      "tests": 1,
+      "testsuite": [
+        {
+          "name": "EvictsLeastRecentlyUsedAndRespectsHits",
+          "file": "\/mnt\/c\/Users\/pc\/Desktop\/PageForge Lite\/tests\/part1_test.cpp",
+          "line": 51
+        }
+      ]
+    },
+    {
+      "name": "BufferPoolLruTest",
+      "tests": 3,
+      "testsuite": [
+        {
+          "name": "MatchesTinyTraceExpectedTable5",
+          "file": "\/mnt\/c\/Users\/pc\/Desktop\/PageForge Lite\/tests\/part1_test.cpp",
+          "line": 71
+        },
+        {
+          "name": "DirtyWriteOnHitAndClearOnEviction",
+          "file": "\/mnt\/c\/Users\/pc\/Desktop\/PageForge Lite\/tests\/part1_test.cpp",
+          "line": 86
+        },
+        {
+          "name": "ResidentPagesAtEndNotFlushed",
+          "file": "\/mnt\/c\/Users\/pc\/Desktop\/PageForge Lite\/tests\/part1_test.cpp",
+          "line": 114
+        }
+      ]
+    },
+    {
+      "name": "ClockPolicyTest",
+      "tests": 1,
+      "testsuite": [
+        {
+          "name": "FillsFramesInOrderAndUsesSecondChance",
+          "file": "\/mnt\/c\/Users\/pc\/Desktop\/PageForge Lite\/tests\/part2_test.cpp",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "name": "Lru2PolicyTest",
+      "tests": 2,
+      "testsuite": [
+        {
+          "name": "EvictsSingleAccessPagesBeforeTwoAccessPages",
+          "file": "\/mnt\/c\/Users\/pc\/Desktop\/PageForge Lite\/tests\/part2_test.cpp",
+          "line": 43
+        },
+        {
+          "name": "DeletesHistoryOnEviction",
+          "file": "\/mnt\/c\/Users\/pc\/Desktop\/PageForge Lite\/tests\/part2_test.cpp",
+          "line": 65
+        }
+      ]
+    },
+    {
+      "name": "ArcPolicyTest",
+      "tests": 1,
+      "testsuite": [
+        {
+          "name": "DropsT1PageWithoutGhostWhenT1FullAndB1Empty",
+          "file": "\/mnt\/c\/Users\/pc\/Desktop\/PageForge Lite\/tests\/part2_test.cpp",
+          "line": 79
+        }
+      ]
+    },
+    {
+      "name": "BufferPoolPart2Test",
+      "tests": 3,
+      "testsuite": [
+        {
+          "name": "ClockMatchesTinyTraceTable5",
+          "file": "\/mnt\/c\/Users\/pc\/Desktop\/PageForge Lite\/tests\/part2_test.cpp",
+          "line": 97
+        },
+        {
+          "name": "Lru2MatchesTinyTraceTable5",
+          "file": "\/mnt\/c\/Users\/pc\/Desktop\/PageForge Lite\/tests\/part2_test.cpp",
+          "line": 112
+        },
+        {
+          "name": "ArcMatchesTinyTraceTable5",
+          "file": "\/mnt\/c\/Users\/pc\/Desktop\/PageForge Lite\/tests\/part2_test.cpp",
+          "line": 127
+        }
+      ]
+    },
+    {
+      "name": "OpsReaderTest",
+      "tests": 2,
+      "testsuite": [
+        {
+          "name": "ReadsTinyHashOps",
+          "file": "\/mnt\/c\/Users\/pc\/Desktop\/PageForge Lite\/tests\/part3_test.cpp",
+          "line": 62
+        },
+        {
+          "name": "ParsesScanAndRejectsBadLines",
+          "file": "\/mnt\/c\/Users\/pc\/Desktop\/PageForge Lite\/tests\/part3_test.cpp",
+          "line": 73
+        }
+      ]
+    },
+    {
+      "name": "ExtendibleHashTest",
+      "tests": 6,
+      "testsuite": [
+        {
+          "name": "StartState",
+          "file": "\/mnt\/c\/Users\/pc\/Desktop\/PageForge Lite\/tests\/part3_test.cpp",
+          "line": 98
+        },
+        {
+          "name": "TinyHashMatchesExpectedDump",
+          "file": "\/mnt\/c\/Users\/pc\/Desktop\/PageForge Lite\/tests\/part3_test.cpp",
+          "line": 108
+        },
+        {
+          "name": "SplitDoublesDirectoryAndRedirectsPointers",
+          "file": "\/mnt\/c\/Users\/pc\/Desktop\/PageForge Lite\/tests\/part3_test.cpp",
+          "line": 121
+        },
+        {
+          "name": "SplitWithoutDoublingWhenLocalDepthBelowGlobal",
+          "file": "\/mnt\/c\/Users\/pc\/Desktop\/PageForge Lite\/tests\/part3_test.cpp",
+          "line": 138
+        },
+        {
+          "name": "DuplicateInsertAndDeleteAccessPatterns",
+          "file": "\/mnt\/c\/Users\/pc\/Desktop\/PageForge Lite\/tests\/part3_test.cpp",
+          "line": 160
+        },
+        {
+          "name": "IdxPointRunsThroughBufferPool",
+          "file": "\/mnt\/c\/Users\/pc\/Desktop\/PageForge Lite\/tests\/part3_test.cpp",
+          "line": 177
+        }
+      ]
+    },
+    {
+      "name": "BPlusTreeTest",
+      "tests": 5,
+      "testsuite": [
+        {
+          "name": "StartState",
+          "file": "\/mnt\/c\/Users\/pc\/Desktop\/PageForge Lite\/tests\/part4_test.cpp",
+          "line": 62
+        },
+        {
+          "name": "TinyBTreeMatchesExpectedDump",
+          "file": "\/mnt\/c\/Users\/pc\/Desktop\/PageForge Lite\/tests\/part4_test.cpp",
+          "line": 73
+        },
+        {
+          "name": "DuplicateInsertAndLazyDeleteWithEmptyLeafScan",
+          "file": "\/mnt\/c\/Users\/pc\/Desktop\/PageForge Lite\/tests\/part4_test.cpp",
+          "line": 86
+        },
+        {
+          "name": "RangeScanStopsOnlyAfterSeeingKeyAboveHi",
+          "file": "\/mnt\/c\/Users\/pc\/Desktop\/PageForge Lite\/tests\/part4_test.cpp",
+          "line": 119
+        },
+        {
+          "name": "LargeOpsRunThroughBufferPool",
+          "file": "\/mnt\/c\/Users\/pc\/Desktop\/PageForge Lite\/tests\/part4_test.cpp",
+          "line": 137
+        }
+      ]
+    }
+  ]
+}

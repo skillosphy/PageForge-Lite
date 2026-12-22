@@ -1,0 +1,5 @@
+if(EXISTS "/mnt/c/Users/pc/Desktop/PageForge Lite/build/pageforge_tests[1]_tests.cmake")
+  include("/mnt/c/Users/pc/Desktop/PageForge Lite/build/pageforge_tests[1]_tests.cmake")
+else()
+  add_test(pageforge_tests_NOT_BUILT pageforge_tests_NOT_BUILT)
+endif()

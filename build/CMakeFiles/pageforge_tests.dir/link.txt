@@ -1,0 +1,1 @@
+/usr/bin/c++ -fsanitize=address -Wl,--dependency-file=CMakeFiles/pageforge_tests.dir/link.d CMakeFiles/pageforge_tests.dir/tests/part1_test.cpp.o CMakeFiles/pageforge_tests.dir/tests/part2_test.cpp.o CMakeFiles/pageforge_tests.dir/tests/part3_test.cpp.o CMakeFiles/pageforge_tests.dir/tests/part4_test.cpp.o -o pageforge_tests  libpageforge_core.a lib/libgtest_main.a lib/libgtest.a

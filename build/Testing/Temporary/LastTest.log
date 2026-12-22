@@ -1,0 +1,732 @@
+Start testing: Dec 20 17:19 PKT
+----------------------------------------------------------
+1/27 Testing: TraceReaderTest.ReadsTinyTrace
+1/27 Test: TraceReaderTest.ReadsTinyTrace
+Command: "/mnt/c/Users/pc/Desktop/PageForge Lite/build/pageforge_tests" "--gtest_filter=TraceReaderTest.ReadsTinyTrace" "--gtest_also_run_disabled_tests"
+Directory: /mnt/c/Users/pc/Desktop/PageForge Lite/build
+"TraceReaderTest.ReadsTinyTrace" start time: Dec 20 17:19 PKT
+Output:
+----------------------------------------------------------
+Running main() from /mnt/c/Users/pc/Desktop/PageForge Lite/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = TraceReaderTest.ReadsTinyTrace
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from TraceReaderTest
+[ RUN      ] TraceReaderTest.ReadsTinyTrace
+[       OK ] TraceReaderTest.ReadsTinyTrace (2 ms)
+[----------] 1 test from TraceReaderTest (2 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (2 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"TraceReaderTest.ReadsTinyTrace" end time: Dec 20 17:19 PKT
+"TraceReaderTest.ReadsTinyTrace" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/27 Testing: TraceReaderTest.SkipsCommentsAndBlankLines
+2/27 Test: TraceReaderTest.SkipsCommentsAndBlankLines
+Command: "/mnt/c/Users/pc/Desktop/PageForge Lite/build/pageforge_tests" "--gtest_filter=TraceReaderTest.SkipsCommentsAndBlankLines" "--gtest_also_run_disabled_tests"
+Directory: /mnt/c/Users/pc/Desktop/PageForge Lite/build
+"TraceReaderTest.SkipsCommentsAndBlankLines" start time: Dec 20 17:19 PKT
+Output:
+----------------------------------------------------------
+Running main() from /mnt/c/Users/pc/Desktop/PageForge Lite/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = TraceReaderTest.SkipsCommentsAndBlankLines
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from TraceReaderTest
+[ RUN      ] TraceReaderTest.SkipsCommentsAndBlankLines
+[       OK ] TraceReaderTest.SkipsCommentsAndBlankLines (8 ms)
+[----------] 1 test from TraceReaderTest (8 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (8 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"TraceReaderTest.SkipsCommentsAndBlankLines" end time: Dec 20 17:19 PKT
+"TraceReaderTest.SkipsCommentsAndBlankLines" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/27 Testing: TraceReaderTest.RejectsMissingFile
+3/27 Test: TraceReaderTest.RejectsMissingFile
+Command: "/mnt/c/Users/pc/Desktop/PageForge Lite/build/pageforge_tests" "--gtest_filter=TraceReaderTest.RejectsMissingFile" "--gtest_also_run_disabled_tests"
+Directory: /mnt/c/Users/pc/Desktop/PageForge Lite/build
+"TraceReaderTest.RejectsMissingFile" start time: Dec 20 17:19 PKT
+Output:
+----------------------------------------------------------
+Running main() from /mnt/c/Users/pc/Desktop/PageForge Lite/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = TraceReaderTest.RejectsMissingFile
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from TraceReaderTest
+[ RUN      ] TraceReaderTest.RejectsMissingFile
+[       OK ] TraceReaderTest.RejectsMissingFile (0 ms)
+[----------] 1 test from TraceReaderTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"TraceReaderTest.RejectsMissingFile" end time: Dec 20 17:19 PKT
+"TraceReaderTest.RejectsMissingFile" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/27 Testing: LruPolicyTest.EvictsLeastRecentlyUsedAndRespectsHits
+4/27 Test: LruPolicyTest.EvictsLeastRecentlyUsedAndRespectsHits
+Command: "/mnt/c/Users/pc/Desktop/PageForge Lite/build/pageforge_tests" "--gtest_filter=LruPolicyTest.EvictsLeastRecentlyUsedAndRespectsHits" "--gtest_also_run_disabled_tests"
+Directory: /mnt/c/Users/pc/Desktop/PageForge Lite/build
+"LruPolicyTest.EvictsLeastRecentlyUsedAndRespectsHits" start time: Dec 20 17:19 PKT
+Output:
+----------------------------------------------------------
+Running main() from /mnt/c/Users/pc/Desktop/PageForge Lite/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = LruPolicyTest.EvictsLeastRecentlyUsedAndRespectsHits
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from LruPolicyTest
+[ RUN      ] LruPolicyTest.EvictsLeastRecentlyUsedAndRespectsHits
+[       OK ] LruPolicyTest.EvictsLeastRecentlyUsedAndRespectsHits (0 ms)
+[----------] 1 test from LruPolicyTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"LruPolicyTest.EvictsLeastRecentlyUsedAndRespectsHits" end time: Dec 20 17:19 PKT
+"LruPolicyTest.EvictsLeastRecentlyUsedAndRespectsHits" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/27 Testing: BufferPoolLruTest.MatchesTinyTraceExpectedTable5
+5/27 Test: BufferPoolLruTest.MatchesTinyTraceExpectedTable5
+Command: "/mnt/c/Users/pc/Desktop/PageForge Lite/build/pageforge_tests" "--gtest_filter=BufferPoolLruTest.MatchesTinyTraceExpectedTable5" "--gtest_also_run_disabled_tests"
+Directory: /mnt/c/Users/pc/Desktop/PageForge Lite/build
+"BufferPoolLruTest.MatchesTinyTraceExpectedTable5" start time: Dec 20 17:19 PKT
+Output:
+----------------------------------------------------------
+Running main() from /mnt/c/Users/pc/Desktop/PageForge Lite/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = BufferPoolLruTest.MatchesTinyTraceExpectedTable5
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from BufferPoolLruTest
+[ RUN      ] BufferPoolLruTest.MatchesTinyTraceExpectedTable5
+[       OK ] BufferPoolLruTest.MatchesTinyTraceExpectedTable5 (2 ms)
+[----------] 1 test from BufferPoolLruTest (2 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (2 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"BufferPoolLruTest.MatchesTinyTraceExpectedTable5" end time: Dec 20 17:19 PKT
+"BufferPoolLruTest.MatchesTinyTraceExpectedTable5" time elapsed: 00:00:00
+----------------------------------------------------------
+
+6/27 Testing: BufferPoolLruTest.DirtyWriteOnHitAndClearOnEviction
+6/27 Test: BufferPoolLruTest.DirtyWriteOnHitAndClearOnEviction
+Command: "/mnt/c/Users/pc/Desktop/PageForge Lite/build/pageforge_tests" "--gtest_filter=BufferPoolLruTest.DirtyWriteOnHitAndClearOnEviction" "--gtest_also_run_disabled_tests"
+Directory: /mnt/c/Users/pc/Desktop/PageForge Lite/build
+"BufferPoolLruTest.DirtyWriteOnHitAndClearOnEviction" start time: Dec 20 17:19 PKT
+Output:
+----------------------------------------------------------
+Running main() from /mnt/c/Users/pc/Desktop/PageForge Lite/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = BufferPoolLruTest.DirtyWriteOnHitAndClearOnEviction
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from BufferPoolLruTest
+[ RUN      ] BufferPoolLruTest.DirtyWriteOnHitAndClearOnEviction
+[       OK ] BufferPoolLruTest.DirtyWriteOnHitAndClearOnEviction (0 ms)
+[----------] 1 test from BufferPoolLruTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"BufferPoolLruTest.DirtyWriteOnHitAndClearOnEviction" end time: Dec 20 17:19 PKT
+"BufferPoolLruTest.DirtyWriteOnHitAndClearOnEviction" time elapsed: 00:00:00
+----------------------------------------------------------
+
+7/27 Testing: BufferPoolLruTest.ResidentPagesAtEndNotFlushed
+7/27 Test: BufferPoolLruTest.ResidentPagesAtEndNotFlushed
+Command: "/mnt/c/Users/pc/Desktop/PageForge Lite/build/pageforge_tests" "--gtest_filter=BufferPoolLruTest.ResidentPagesAtEndNotFlushed" "--gtest_also_run_disabled_tests"
+Directory: /mnt/c/Users/pc/Desktop/PageForge Lite/build
+"BufferPoolLruTest.ResidentPagesAtEndNotFlushed" start time: Dec 20 17:19 PKT
+Output:
+----------------------------------------------------------
+Running main() from /mnt/c/Users/pc/Desktop/PageForge Lite/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = BufferPoolLruTest.ResidentPagesAtEndNotFlushed
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from BufferPoolLruTest
+[ RUN      ] BufferPoolLruTest.ResidentPagesAtEndNotFlushed
+[       OK ] BufferPoolLruTest.ResidentPagesAtEndNotFlushed (0 ms)
+[----------] 1 test from BufferPoolLruTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"BufferPoolLruTest.ResidentPagesAtEndNotFlushed" end time: Dec 20 17:19 PKT
+"BufferPoolLruTest.ResidentPagesAtEndNotFlushed" time elapsed: 00:00:00
+----------------------------------------------------------
+
+8/27 Testing: ClockPolicyTest.FillsFramesInOrderAndUsesSecondChance
+8/27 Test: ClockPolicyTest.FillsFramesInOrderAndUsesSecondChance
+Command: "/mnt/c/Users/pc/Desktop/PageForge Lite/build/pageforge_tests" "--gtest_filter=ClockPolicyTest.FillsFramesInOrderAndUsesSecondChance" "--gtest_also_run_disabled_tests"
+Directory: /mnt/c/Users/pc/Desktop/PageForge Lite/build
+"ClockPolicyTest.FillsFramesInOrderAndUsesSecondChance" start time: Dec 20 17:19 PKT
+Output:
+----------------------------------------------------------
+Running main() from /mnt/c/Users/pc/Desktop/PageForge Lite/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ClockPolicyTest.FillsFramesInOrderAndUsesSecondChance
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ClockPolicyTest
+[ RUN      ] ClockPolicyTest.FillsFramesInOrderAndUsesSecondChance
+[       OK ] ClockPolicyTest.FillsFramesInOrderAndUsesSecondChance (0 ms)
+[----------] 1 test from ClockPolicyTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"ClockPolicyTest.FillsFramesInOrderAndUsesSecondChance" end time: Dec 20 17:19 PKT
+"ClockPolicyTest.FillsFramesInOrderAndUsesSecondChance" time elapsed: 00:00:00
+----------------------------------------------------------
+
+9/27 Testing: Lru2PolicyTest.EvictsSingleAccessPagesBeforeTwoAccessPages
+9/27 Test: Lru2PolicyTest.EvictsSingleAccessPagesBeforeTwoAccessPages
+Command: "/mnt/c/Users/pc/Desktop/PageForge Lite/build/pageforge_tests" "--gtest_filter=Lru2PolicyTest.EvictsSingleAccessPagesBeforeTwoAccessPages" "--gtest_also_run_disabled_tests"
+Directory: /mnt/c/Users/pc/Desktop/PageForge Lite/build
+"Lru2PolicyTest.EvictsSingleAccessPagesBeforeTwoAccessPages" start time: Dec 20 17:19 PKT
+Output:
+----------------------------------------------------------
+Running main() from /mnt/c/Users/pc/Desktop/PageForge Lite/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Lru2PolicyTest.EvictsSingleAccessPagesBeforeTwoAccessPages
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Lru2PolicyTest
+[ RUN      ] Lru2PolicyTest.EvictsSingleAccessPagesBeforeTwoAccessPages
+[       OK ] Lru2PolicyTest.EvictsSingleAccessPagesBeforeTwoAccessPages (0 ms)
+[----------] 1 test from Lru2PolicyTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"Lru2PolicyTest.EvictsSingleAccessPagesBeforeTwoAccessPages" end time: Dec 20 17:19 PKT
+"Lru2PolicyTest.EvictsSingleAccessPagesBeforeTwoAccessPages" time elapsed: 00:00:00
+----------------------------------------------------------
+
+10/27 Testing: Lru2PolicyTest.DeletesHistoryOnEviction
+10/27 Test: Lru2PolicyTest.DeletesHistoryOnEviction
+Command: "/mnt/c/Users/pc/Desktop/PageForge Lite/build/pageforge_tests" "--gtest_filter=Lru2PolicyTest.DeletesHistoryOnEviction" "--gtest_also_run_disabled_tests"
+Directory: /mnt/c/Users/pc/Desktop/PageForge Lite/build
+"Lru2PolicyTest.DeletesHistoryOnEviction" start time: Dec 20 17:19 PKT
+Output:
+----------------------------------------------------------
+Running main() from /mnt/c/Users/pc/Desktop/PageForge Lite/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Lru2PolicyTest.DeletesHistoryOnEviction
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Lru2PolicyTest
+[ RUN      ] Lru2PolicyTest.DeletesHistoryOnEviction
+[       OK ] Lru2PolicyTest.DeletesHistoryOnEviction (0 ms)
+[----------] 1 test from Lru2PolicyTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"Lru2PolicyTest.DeletesHistoryOnEviction" end time: Dec 20 17:19 PKT
+"Lru2PolicyTest.DeletesHistoryOnEviction" time elapsed: 00:00:00
+----------------------------------------------------------
+
+11/27 Testing: ArcPolicyTest.DropsT1PageWithoutGhostWhenT1FullAndB1Empty
+11/27 Test: ArcPolicyTest.DropsT1PageWithoutGhostWhenT1FullAndB1Empty
+Command: "/mnt/c/Users/pc/Desktop/PageForge Lite/build/pageforge_tests" "--gtest_filter=ArcPolicyTest.DropsT1PageWithoutGhostWhenT1FullAndB1Empty" "--gtest_also_run_disabled_tests"
+Directory: /mnt/c/Users/pc/Desktop/PageForge Lite/build
+"ArcPolicyTest.DropsT1PageWithoutGhostWhenT1FullAndB1Empty" start time: Dec 20 17:19 PKT
+Output:
+----------------------------------------------------------
+Running main() from /mnt/c/Users/pc/Desktop/PageForge Lite/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ArcPolicyTest.DropsT1PageWithoutGhostWhenT1FullAndB1Empty
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ArcPolicyTest
+[ RUN      ] ArcPolicyTest.DropsT1PageWithoutGhostWhenT1FullAndB1Empty
+[       OK ] ArcPolicyTest.DropsT1PageWithoutGhostWhenT1FullAndB1Empty (0 ms)
+[----------] 1 test from ArcPolicyTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"ArcPolicyTest.DropsT1PageWithoutGhostWhenT1FullAndB1Empty" end time: Dec 20 17:19 PKT
+"ArcPolicyTest.DropsT1PageWithoutGhostWhenT1FullAndB1Empty" time elapsed: 00:00:00
+----------------------------------------------------------
+
+12/27 Testing: BufferPoolPart2Test.ClockMatchesTinyTraceTable5
+12/27 Test: BufferPoolPart2Test.ClockMatchesTinyTraceTable5
+Command: "/mnt/c/Users/pc/Desktop/PageForge Lite/build/pageforge_tests" "--gtest_filter=BufferPoolPart2Test.ClockMatchesTinyTraceTable5" "--gtest_also_run_disabled_tests"
+Directory: /mnt/c/Users/pc/Desktop/PageForge Lite/build
+"BufferPoolPart2Test.ClockMatchesTinyTraceTable5" start time: Dec 20 17:19 PKT
+Output:
+----------------------------------------------------------
+Running main() from /mnt/c/Users/pc/Desktop/PageForge Lite/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = BufferPoolPart2Test.ClockMatchesTinyTraceTable5
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from BufferPoolPart2Test
+[ RUN      ] BufferPoolPart2Test.ClockMatchesTinyTraceTable5
+[       OK ] BufferPoolPart2Test.ClockMatchesTinyTraceTable5 (2 ms)
+[----------] 1 test from BufferPoolPart2Test (2 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (2 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"BufferPoolPart2Test.ClockMatchesTinyTraceTable5" end time: Dec 20 17:19 PKT
+"BufferPoolPart2Test.ClockMatchesTinyTraceTable5" time elapsed: 00:00:00
+----------------------------------------------------------
+
+13/27 Testing: BufferPoolPart2Test.Lru2MatchesTinyTraceTable5
+13/27 Test: BufferPoolPart2Test.Lru2MatchesTinyTraceTable5
+Command: "/mnt/c/Users/pc/Desktop/PageForge Lite/build/pageforge_tests" "--gtest_filter=BufferPoolPart2Test.Lru2MatchesTinyTraceTable5" "--gtest_also_run_disabled_tests"
+Directory: /mnt/c/Users/pc/Desktop/PageForge Lite/build
+"BufferPoolPart2Test.Lru2MatchesTinyTraceTable5" start time: Dec 20 17:19 PKT
+Output:
+----------------------------------------------------------
+Running main() from /mnt/c/Users/pc/Desktop/PageForge Lite/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = BufferPoolPart2Test.Lru2MatchesTinyTraceTable5
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from BufferPoolPart2Test
+[ RUN      ] BufferPoolPart2Test.Lru2MatchesTinyTraceTable5
+[       OK ] BufferPoolPart2Test.Lru2MatchesTinyTraceTable5 (2 ms)
+[----------] 1 test from BufferPoolPart2Test (2 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (3 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"BufferPoolPart2Test.Lru2MatchesTinyTraceTable5" end time: Dec 20 17:19 PKT
+"BufferPoolPart2Test.Lru2MatchesTinyTraceTable5" time elapsed: 00:00:00
+----------------------------------------------------------
+
+14/27 Testing: BufferPoolPart2Test.ArcMatchesTinyTraceTable5
+14/27 Test: BufferPoolPart2Test.ArcMatchesTinyTraceTable5
+Command: "/mnt/c/Users/pc/Desktop/PageForge Lite/build/pageforge_tests" "--gtest_filter=BufferPoolPart2Test.ArcMatchesTinyTraceTable5" "--gtest_also_run_disabled_tests"
+Directory: /mnt/c/Users/pc/Desktop/PageForge Lite/build
+"BufferPoolPart2Test.ArcMatchesTinyTraceTable5" start time: Dec 20 17:19 PKT
+Output:
+----------------------------------------------------------
+Running main() from /mnt/c/Users/pc/Desktop/PageForge Lite/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = BufferPoolPart2Test.ArcMatchesTinyTraceTable5
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from BufferPoolPart2Test
+[ RUN      ] BufferPoolPart2Test.ArcMatchesTinyTraceTable5
+[       OK ] BufferPoolPart2Test.ArcMatchesTinyTraceTable5 (2 ms)
+[----------] 1 test from BufferPoolPart2Test (2 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (2 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"BufferPoolPart2Test.ArcMatchesTinyTraceTable5" end time: Dec 20 17:19 PKT
+"BufferPoolPart2Test.ArcMatchesTinyTraceTable5" time elapsed: 00:00:00
+----------------------------------------------------------
+
+15/27 Testing: OpsReaderTest.ReadsTinyHashOps
+15/27 Test: OpsReaderTest.ReadsTinyHashOps
+Command: "/mnt/c/Users/pc/Desktop/PageForge Lite/build/pageforge_tests" "--gtest_filter=OpsReaderTest.ReadsTinyHashOps" "--gtest_also_run_disabled_tests"
+Directory: /mnt/c/Users/pc/Desktop/PageForge Lite/build
+"OpsReaderTest.ReadsTinyHashOps" start time: Dec 20 17:19 PKT
+Output:
+----------------------------------------------------------
+Running main() from /mnt/c/Users/pc/Desktop/PageForge Lite/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = OpsReaderTest.ReadsTinyHashOps
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from OpsReaderTest
+[ RUN      ] OpsReaderTest.ReadsTinyHashOps
+[       OK ] OpsReaderTest.ReadsTinyHashOps (2 ms)
+[----------] 1 test from OpsReaderTest (2 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (2 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"OpsReaderTest.ReadsTinyHashOps" end time: Dec 20 17:19 PKT
+"OpsReaderTest.ReadsTinyHashOps" time elapsed: 00:00:00
+----------------------------------------------------------
+
+16/27 Testing: OpsReaderTest.ParsesScanAndRejectsBadLines
+16/27 Test: OpsReaderTest.ParsesScanAndRejectsBadLines
+Command: "/mnt/c/Users/pc/Desktop/PageForge Lite/build/pageforge_tests" "--gtest_filter=OpsReaderTest.ParsesScanAndRejectsBadLines" "--gtest_also_run_disabled_tests"
+Directory: /mnt/c/Users/pc/Desktop/PageForge Lite/build
+"OpsReaderTest.ParsesScanAndRejectsBadLines" start time: Dec 20 17:19 PKT
+Output:
+----------------------------------------------------------
+Running main() from /mnt/c/Users/pc/Desktop/PageForge Lite/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = OpsReaderTest.ParsesScanAndRejectsBadLines
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from OpsReaderTest
+[ RUN      ] OpsReaderTest.ParsesScanAndRejectsBadLines
+[       OK ] OpsReaderTest.ParsesScanAndRejectsBadLines (13 ms)
+[----------] 1 test from OpsReaderTest (13 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (13 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.04 sec
+----------------------------------------------------------
+Test Passed.
+"OpsReaderTest.ParsesScanAndRejectsBadLines" end time: Dec 20 17:19 PKT
+"OpsReaderTest.ParsesScanAndRejectsBadLines" time elapsed: 00:00:00
+----------------------------------------------------------
+
+17/27 Testing: ExtendibleHashTest.StartState
+17/27 Test: ExtendibleHashTest.StartState
+Command: "/mnt/c/Users/pc/Desktop/PageForge Lite/build/pageforge_tests" "--gtest_filter=ExtendibleHashTest.StartState" "--gtest_also_run_disabled_tests"
+Directory: /mnt/c/Users/pc/Desktop/PageForge Lite/build
+"ExtendibleHashTest.StartState" start time: Dec 20 17:19 PKT
+Output:
+----------------------------------------------------------
+Running main() from /mnt/c/Users/pc/Desktop/PageForge Lite/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ExtendibleHashTest.StartState
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ExtendibleHashTest
+[ RUN      ] ExtendibleHashTest.StartState
+[       OK ] ExtendibleHashTest.StartState (0 ms)
+[----------] 1 test from ExtendibleHashTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"ExtendibleHashTest.StartState" end time: Dec 20 17:19 PKT
+"ExtendibleHashTest.StartState" time elapsed: 00:00:00
+----------------------------------------------------------
+
+18/27 Testing: ExtendibleHashTest.TinyHashMatchesExpectedDump
+18/27 Test: ExtendibleHashTest.TinyHashMatchesExpectedDump
+Command: "/mnt/c/Users/pc/Desktop/PageForge Lite/build/pageforge_tests" "--gtest_filter=ExtendibleHashTest.TinyHashMatchesExpectedDump" "--gtest_also_run_disabled_tests"
+Directory: /mnt/c/Users/pc/Desktop/PageForge Lite/build
+"ExtendibleHashTest.TinyHashMatchesExpectedDump" start time: Dec 20 17:19 PKT
+Output:
+----------------------------------------------------------
+Running main() from /mnt/c/Users/pc/Desktop/PageForge Lite/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ExtendibleHashTest.TinyHashMatchesExpectedDump
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ExtendibleHashTest
+[ RUN      ] ExtendibleHashTest.TinyHashMatchesExpectedDump
+[       OK ] ExtendibleHashTest.TinyHashMatchesExpectedDump (4 ms)
+[----------] 1 test from ExtendibleHashTest (4 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (4 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"ExtendibleHashTest.TinyHashMatchesExpectedDump" end time: Dec 20 17:19 PKT
+"ExtendibleHashTest.TinyHashMatchesExpectedDump" time elapsed: 00:00:00
+----------------------------------------------------------
+
+19/27 Testing: ExtendibleHashTest.SplitDoublesDirectoryAndRedirectsPointers
+19/27 Test: ExtendibleHashTest.SplitDoublesDirectoryAndRedirectsPointers
+Command: "/mnt/c/Users/pc/Desktop/PageForge Lite/build/pageforge_tests" "--gtest_filter=ExtendibleHashTest.SplitDoublesDirectoryAndRedirectsPointers" "--gtest_also_run_disabled_tests"
+Directory: /mnt/c/Users/pc/Desktop/PageForge Lite/build
+"ExtendibleHashTest.SplitDoublesDirectoryAndRedirectsPointers" start time: Dec 20 17:19 PKT
+Output:
+----------------------------------------------------------
+Running main() from /mnt/c/Users/pc/Desktop/PageForge Lite/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ExtendibleHashTest.SplitDoublesDirectoryAndRedirectsPointers
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ExtendibleHashTest
+[ RUN      ] ExtendibleHashTest.SplitDoublesDirectoryAndRedirectsPointers
+[       OK ] ExtendibleHashTest.SplitDoublesDirectoryAndRedirectsPointers (0 ms)
+[----------] 1 test from ExtendibleHashTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"ExtendibleHashTest.SplitDoublesDirectoryAndRedirectsPointers" end time: Dec 20 17:19 PKT
+"ExtendibleHashTest.SplitDoublesDirectoryAndRedirectsPointers" time elapsed: 00:00:00
+----------------------------------------------------------
+
+20/27 Testing: ExtendibleHashTest.SplitWithoutDoublingWhenLocalDepthBelowGlobal
+20/27 Test: ExtendibleHashTest.SplitWithoutDoublingWhenLocalDepthBelowGlobal
+Command: "/mnt/c/Users/pc/Desktop/PageForge Lite/build/pageforge_tests" "--gtest_filter=ExtendibleHashTest.SplitWithoutDoublingWhenLocalDepthBelowGlobal" "--gtest_also_run_disabled_tests"
+Directory: /mnt/c/Users/pc/Desktop/PageForge Lite/build
+"ExtendibleHashTest.SplitWithoutDoublingWhenLocalDepthBelowGlobal" start time: Dec 20 17:19 PKT
+Output:
+----------------------------------------------------------
+Running main() from /mnt/c/Users/pc/Desktop/PageForge Lite/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ExtendibleHashTest.SplitWithoutDoublingWhenLocalDepthBelowGlobal
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ExtendibleHashTest
+[ RUN      ] ExtendibleHashTest.SplitWithoutDoublingWhenLocalDepthBelowGlobal
+[       OK ] ExtendibleHashTest.SplitWithoutDoublingWhenLocalDepthBelowGlobal (0 ms)
+[----------] 1 test from ExtendibleHashTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"ExtendibleHashTest.SplitWithoutDoublingWhenLocalDepthBelowGlobal" end time: Dec 20 17:19 PKT
+"ExtendibleHashTest.SplitWithoutDoublingWhenLocalDepthBelowGlobal" time elapsed: 00:00:00
+----------------------------------------------------------
+
+21/27 Testing: ExtendibleHashTest.DuplicateInsertAndDeleteAccessPatterns
+21/27 Test: ExtendibleHashTest.DuplicateInsertAndDeleteAccessPatterns
+Command: "/mnt/c/Users/pc/Desktop/PageForge Lite/build/pageforge_tests" "--gtest_filter=ExtendibleHashTest.DuplicateInsertAndDeleteAccessPatterns" "--gtest_also_run_disabled_tests"
+Directory: /mnt/c/Users/pc/Desktop/PageForge Lite/build
+"ExtendibleHashTest.DuplicateInsertAndDeleteAccessPatterns" start time: Dec 20 17:19 PKT
+Output:
+----------------------------------------------------------
+Running main() from /mnt/c/Users/pc/Desktop/PageForge Lite/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ExtendibleHashTest.DuplicateInsertAndDeleteAccessPatterns
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ExtendibleHashTest
+[ RUN      ] ExtendibleHashTest.DuplicateInsertAndDeleteAccessPatterns
+[       OK ] ExtendibleHashTest.DuplicateInsertAndDeleteAccessPatterns (0 ms)
+[----------] 1 test from ExtendibleHashTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"ExtendibleHashTest.DuplicateInsertAndDeleteAccessPatterns" end time: Dec 20 17:19 PKT
+"ExtendibleHashTest.DuplicateInsertAndDeleteAccessPatterns" time elapsed: 00:00:00
+----------------------------------------------------------
+
+22/27 Testing: ExtendibleHashTest.IdxPointRunsThroughBufferPool
+22/27 Test: ExtendibleHashTest.IdxPointRunsThroughBufferPool
+Command: "/mnt/c/Users/pc/Desktop/PageForge Lite/build/pageforge_tests" "--gtest_filter=ExtendibleHashTest.IdxPointRunsThroughBufferPool" "--gtest_also_run_disabled_tests"
+Directory: /mnt/c/Users/pc/Desktop/PageForge Lite/build
+"ExtendibleHashTest.IdxPointRunsThroughBufferPool" start time: Dec 20 17:19 PKT
+Output:
+----------------------------------------------------------
+Running main() from /mnt/c/Users/pc/Desktop/PageForge Lite/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ExtendibleHashTest.IdxPointRunsThroughBufferPool
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ExtendibleHashTest
+[ RUN      ] ExtendibleHashTest.IdxPointRunsThroughBufferPool
+[       OK ] ExtendibleHashTest.IdxPointRunsThroughBufferPool (397 ms)
+[----------] 1 test from ExtendibleHashTest (397 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (397 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.43 sec
+----------------------------------------------------------
+Test Passed.
+"ExtendibleHashTest.IdxPointRunsThroughBufferPool" end time: Dec 20 17:19 PKT
+"ExtendibleHashTest.IdxPointRunsThroughBufferPool" time elapsed: 00:00:00
+----------------------------------------------------------
+
+23/27 Testing: BPlusTreeTest.StartState
+23/27 Test: BPlusTreeTest.StartState
+Command: "/mnt/c/Users/pc/Desktop/PageForge Lite/build/pageforge_tests" "--gtest_filter=BPlusTreeTest.StartState" "--gtest_also_run_disabled_tests"
+Directory: /mnt/c/Users/pc/Desktop/PageForge Lite/build
+"BPlusTreeTest.StartState" start time: Dec 20 17:19 PKT
+Output:
+----------------------------------------------------------
+Running main() from /mnt/c/Users/pc/Desktop/PageForge Lite/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = BPlusTreeTest.StartState
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from BPlusTreeTest
+[ RUN      ] BPlusTreeTest.StartState
+[       OK ] BPlusTreeTest.StartState (0 ms)
+[----------] 1 test from BPlusTreeTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"BPlusTreeTest.StartState" end time: Dec 20 17:19 PKT
+"BPlusTreeTest.StartState" time elapsed: 00:00:00
+----------------------------------------------------------
+
+24/27 Testing: BPlusTreeTest.TinyBTreeMatchesExpectedDump
+24/27 Test: BPlusTreeTest.TinyBTreeMatchesExpectedDump
+Command: "/mnt/c/Users/pc/Desktop/PageForge Lite/build/pageforge_tests" "--gtest_filter=BPlusTreeTest.TinyBTreeMatchesExpectedDump" "--gtest_also_run_disabled_tests"
+Directory: /mnt/c/Users/pc/Desktop/PageForge Lite/build
+"BPlusTreeTest.TinyBTreeMatchesExpectedDump" start time: Dec 20 17:19 PKT
+Output:
+----------------------------------------------------------
+Running main() from /mnt/c/Users/pc/Desktop/PageForge Lite/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = BPlusTreeTest.TinyBTreeMatchesExpectedDump
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from BPlusTreeTest
+[ RUN      ] BPlusTreeTest.TinyBTreeMatchesExpectedDump
+[       OK ] BPlusTreeTest.TinyBTreeMatchesExpectedDump (5 ms)
+[----------] 1 test from BPlusTreeTest (5 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (5 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"BPlusTreeTest.TinyBTreeMatchesExpectedDump" end time: Dec 20 17:19 PKT
+"BPlusTreeTest.TinyBTreeMatchesExpectedDump" time elapsed: 00:00:00
+----------------------------------------------------------
+
+25/27 Testing: BPlusTreeTest.DuplicateInsertAndLazyDeleteWithEmptyLeafScan
+25/27 Test: BPlusTreeTest.DuplicateInsertAndLazyDeleteWithEmptyLeafScan
+Command: "/mnt/c/Users/pc/Desktop/PageForge Lite/build/pageforge_tests" "--gtest_filter=BPlusTreeTest.DuplicateInsertAndLazyDeleteWithEmptyLeafScan" "--gtest_also_run_disabled_tests"
+Directory: /mnt/c/Users/pc/Desktop/PageForge Lite/build
+"BPlusTreeTest.DuplicateInsertAndLazyDeleteWithEmptyLeafScan" start time: Dec 20 17:19 PKT
+Output:
+----------------------------------------------------------
+Running main() from /mnt/c/Users/pc/Desktop/PageForge Lite/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = BPlusTreeTest.DuplicateInsertAndLazyDeleteWithEmptyLeafScan
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from BPlusTreeTest
+[ RUN      ] BPlusTreeTest.DuplicateInsertAndLazyDeleteWithEmptyLeafScan
+[       OK ] BPlusTreeTest.DuplicateInsertAndLazyDeleteWithEmptyLeafScan (0 ms)
+[----------] 1 test from BPlusTreeTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"BPlusTreeTest.DuplicateInsertAndLazyDeleteWithEmptyLeafScan" end time: Dec 20 17:19 PKT
+"BPlusTreeTest.DuplicateInsertAndLazyDeleteWithEmptyLeafScan" time elapsed: 00:00:00
+----------------------------------------------------------
+
+26/27 Testing: BPlusTreeTest.RangeScanStopsOnlyAfterSeeingKeyAboveHi
+26/27 Test: BPlusTreeTest.RangeScanStopsOnlyAfterSeeingKeyAboveHi
+Command: "/mnt/c/Users/pc/Desktop/PageForge Lite/build/pageforge_tests" "--gtest_filter=BPlusTreeTest.RangeScanStopsOnlyAfterSeeingKeyAboveHi" "--gtest_also_run_disabled_tests"
+Directory: /mnt/c/Users/pc/Desktop/PageForge Lite/build
+"BPlusTreeTest.RangeScanStopsOnlyAfterSeeingKeyAboveHi" start time: Dec 20 17:19 PKT
+Output:
+----------------------------------------------------------
+Running main() from /mnt/c/Users/pc/Desktop/PageForge Lite/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = BPlusTreeTest.RangeScanStopsOnlyAfterSeeingKeyAboveHi
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from BPlusTreeTest
+[ RUN      ] BPlusTreeTest.RangeScanStopsOnlyAfterSeeingKeyAboveHi
+[       OK ] BPlusTreeTest.RangeScanStopsOnlyAfterSeeingKeyAboveHi (0 ms)
+[----------] 1 test from BPlusTreeTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"BPlusTreeTest.RangeScanStopsOnlyAfterSeeingKeyAboveHi" end time: Dec 20 17:19 PKT
+"BPlusTreeTest.RangeScanStopsOnlyAfterSeeingKeyAboveHi" time elapsed: 00:00:00
+----------------------------------------------------------
+
+27/27 Testing: BPlusTreeTest.LargeOpsRunThroughBufferPool
+27/27 Test: BPlusTreeTest.LargeOpsRunThroughBufferPool
+Command: "/mnt/c/Users/pc/Desktop/PageForge Lite/build/pageforge_tests" "--gtest_filter=BPlusTreeTest.LargeOpsRunThroughBufferPool" "--gtest_also_run_disabled_tests"
+Directory: /mnt/c/Users/pc/Desktop/PageForge Lite/build
+"BPlusTreeTest.LargeOpsRunThroughBufferPool" start time: Dec 20 17:19 PKT
+Output:
+----------------------------------------------------------
+Running main() from /mnt/c/Users/pc/Desktop/PageForge Lite/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = BPlusTreeTest.LargeOpsRunThroughBufferPool
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from BPlusTreeTest
+[ RUN      ] BPlusTreeTest.LargeOpsRunThroughBufferPool
+[       OK ] BPlusTreeTest.LargeOpsRunThroughBufferPool (1632 ms)
+[----------] 1 test from BPlusTreeTest (1632 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (1632 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   1.70 sec
+----------------------------------------------------------
+Test Passed.
+"BPlusTreeTest.LargeOpsRunThroughBufferPool" end time: Dec 20 17:19 PKT
+"BPlusTreeTest.LargeOpsRunThroughBufferPool" time elapsed: 00:00:01
+----------------------------------------------------------
+
+End testing: Dec 20 17:19 PKT

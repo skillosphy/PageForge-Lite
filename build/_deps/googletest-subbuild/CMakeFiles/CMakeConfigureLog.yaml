@@ -1,0 +1,108 @@
+
+---
+events:
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CMakeDetermineSystem.cmake:12 (find_program)"
+      - "CMakeLists.txt:16 (project)"
+    mode: "program"
+    variable: "CMAKE_UNAME"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "uname"
+    candidate_directories:
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/usr/bin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/usr/games/"
+      - "/usr/local/games/"
+      - "/usr/lib/wsl/lib/"
+      - "/mnt/c/Users/pc/.gemini/antigravity/bin/"
+      - "/mnt/c/Users/pc/AppData/Roaming/Antigravity/bin/"
+      - "/mnt/c/Python315/Scripts/"
+      - "/mnt/c/Python315/"
+      - "/mnt/c/WINDOWS/system32/"
+      - "/mnt/c/WINDOWS/"
+      - "/mnt/c/WINDOWS/System32/Wbem/"
+      - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/"
+      - "/mnt/c/WINDOWS/System32/OpenSSH/"
+      - "/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "/mnt/c/Program Files/Git/cmd/"
+      - "/mnt/c/msys64/ucrt64/bin/"
+      - "/mnt/c/Program Files/nodejs/"
+      - "/mnt/c/ProgramData/chocolatey/bin/"
+      - "/mnt/c/Users/pc/.local/bin/"
+      - "/mnt/c/Users/pc/AppData/Local/Microsoft/WindowsApps/"
+      - "/mnt/c/Users/pc/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "/mnt/c/Users/pc/AppData/Local/Python/bin/"
+      - "/mnt/c/Users/pc/AppData/Local/Programs/Antigravity IDE/bin/"
+      - "/mnt/c/Users/pc/AppData/Local/Microsoft/dotnet/"
+      - "/mnt/c/Users/pc/.dotnet/tools/"
+      - "/mnt/c/Users/pc/AppData/Local/Microsoft/WinGet/Packages/UPX.UPX_Microsoft.Winget.Source_8wekyb3d8bbwe/upx-5.2.0-win64/"
+      - "/mnt/c/Users/pc/AppData/Local/Microsoft/WinGet/Packages/Spicetify.Spicetify_Microsoft.Winget.Source_8wekyb3d8bbwe/"
+      - "/mnt/c/Users/pc/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
+      - "/mnt/c/Users/pc/AppData/Roaming/npm/"
+    searched_directories:
+      - "/usr/local/sbin/uname"
+      - "/usr/local/bin/uname"
+      - "/usr/sbin/uname"
+    found: "/usr/bin/uname"
+    search_context:
+      ENV{PATH}:
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/usr/lib/wsl/lib"
+        - "/mnt/c/Users/pc/.gemini/antigravity/bin"
+        - "/mnt/c/Users/pc/AppData/Roaming/Antigravity/bin"
+        - "/mnt/c/Python315/Scripts/"
+        - "/mnt/c/Python315/"
+        - "/mnt/c/WINDOWS/system32"
+        - "/mnt/c/WINDOWS"
+        - "/mnt/c/WINDOWS/System32/Wbem"
+        - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/"
+        - "/mnt/c/WINDOWS/System32/OpenSSH/"
+        - "/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR"
+        - "/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common"
+        - "/mnt/c/Program Files/Git/cmd"
+        - "/mnt/c/msys64/ucrt64/bin"
+        - "/mnt/c/Program Files/nodejs/"
+        - "/mnt/c/ProgramData/chocolatey/bin"
+        - "/mnt/c/Users/pc/.local/bin"
+        - "/mnt/c/Users/pc/AppData/Local/Microsoft/WindowsApps"
+        - "/mnt/c/Users/pc/AppData/Local/Programs/Microsoft VS Code/bin"
+        - "/mnt/c/Users/pc/AppData/Local/Python/bin"
+        - "/mnt/c/Users/pc/AppData/Local/Programs/Antigravity IDE/bin"
+        - "/mnt/c/Users/pc/AppData/Local/Microsoft/dotnet"
+        - "/mnt/c/Users/pc/.dotnet/tools"
+        - "/mnt/c/Users/pc/AppData/Local/Microsoft/WinGet/Packages/UPX.UPX_Microsoft.Winget.Source_8wekyb3d8bbwe/upx-5.2.0-win64"
+        - "/mnt/c/Users/pc/AppData/Local/Microsoft/WinGet/Packages/Spicetify.Spicetify_Microsoft.Winget.Source_8wekyb3d8bbwe"
+        - "/mnt/c/Users/pc/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim"
+        - "/mnt/c/Users/pc/.local/bin"
+        - "/mnt/c/Users/pc/AppData/Roaming/npm"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CMakeDetermineSystem.cmake:212 (message)"
+      - "CMakeLists.txt:16 (project)"
+    message: |
+      The system is: Linux - 6.18.33.2-microsoft-standard-WSL2 - x86_64
+...

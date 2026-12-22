@@ -1,0 +1,1 @@
+/usr/bin/c++ -fsanitize=address -Wl,--dependency-file=CMakeFiles/index_sim.dir/link.d CMakeFiles/index_sim.dir/src/index_sim_main.cpp.o -o index_sim  libpageforge_core.a
